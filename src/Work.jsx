@@ -1,3 +1,4 @@
+import Arrow from './Arrow.jsx';
 import { useRef } from 'react';
 import { ProjectArt, projects } from './projects.jsx';
 
@@ -19,7 +20,7 @@ function ProjectCard({ project }) {
       <div className="project-details">
         <p className="project-category">{project.category}</p>
         <p className="project-description" id={descriptionId}>{project.description}</p>
-        {project.url && <span className="project-link">Visit game website ↗</span>}
+        {project.url && <span className="project-link">Visit game website <Arrow /></span>}
       </div>
     </Card>
   );
@@ -65,9 +66,7 @@ export default function Work() {
             rel="noreferrer"
           >
             View all projects
-            <svg className="project-arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none">
-              <path d="M6 18 18 6M8 6h10v10" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
+            <Arrow />
           </a>
         </div>
         <div className="project-list">

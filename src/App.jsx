@@ -1,13 +1,16 @@
+import Arrow from './Arrow.jsx';
 import { useEffect, useRef, useState } from 'react';
 import Contact, { ContactLinks } from './Contact.jsx';
 import Hero from './Hero.jsx';
 import Work from './Work.jsx';
+import Branding from './Branding.jsx';
 import portrait from './assets/sophiya-portrait.jpg';
 
 const contactHref = './contact.html';
 const navigation = [
   ['about', 'About'],
   ['work', 'Work'],
+  ['branding', 'Branding'],
   ['contact', 'Contact'],
 ];
 const skills = ['UI Design', 'UX Research', 'Prototyping', 'Wireframing'];
@@ -86,7 +89,7 @@ function About() {
           <p className="eyebrow"><span /> About me</p>
           <h2 id="about-title">Hi, I’m <span>Sophiya.</span></h2>
           <p>I’m a UI/UX designer and Computer Science student based in Kathmandu, Nepal.</p>
-          <p>I enjoy designing user-centered digital experiences, from SaaS products and web applications to mobile interfaces. I focus on turning complex ideas into simple, intuitive, and meaningful designs.</p>
+          <p>I enjoy designing user-centered digital experiences, from SaaS products and web applications to mobile interfaces.</p>
         </div>
         <figure className="about-portrait">
           <img
@@ -133,14 +136,14 @@ function Footer({ isContactPage }) {
           <div className="footer-links">
             <h2>Find me online</h2>
             <ul>
-              <li><a href="https://www.linkedin.com/in/sophiya-shrestha-aa5981316/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
-              <li><a href="https://github.com/sophiyashres" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.linkedin.com/in/sophiya-shrestha-aa5981316/" target="_blank" rel="noreferrer">LinkedIn <Arrow /></a></li>
+              <li><a href="https://github.com/sophiyashres" target="_blank" rel="noreferrer">GitHub <Arrow /></a></li>
             </ul>
           </div>
         </div>
         <div className="footer-bottom">
           <p>© 2026 Sophiya Shrestha</p>
-          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+          <a href="#top">Back to top <Arrow direction="up" /></a>
         </div>
       </div>
     </footer>
@@ -189,6 +192,7 @@ export default function App({ isContactPage }) {
             <Hero />
             <About />
             <Work />
+            <Branding />
           </>
         )}
       </main>

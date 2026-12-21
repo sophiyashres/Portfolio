@@ -1,3 +1,4 @@
+import Arrow from './Arrow.jsx';
 import { useEffect, useRef } from 'react';
 
 function TitleWord({ word }) {
@@ -86,9 +87,8 @@ export default function Hero() {
           </h1>
         </div>
         <div className="hero-footer">
-          <p>I’m a Computer Science student who designs simple, thoughtful and engaging digital experiences.</p>
           <div className="hero-actions">
-            <a className="hero-work-link" href="#work">View my work <span aria-hidden="true">↓</span></a>
+            <a className="hero-work-link" href="#work">View my work <Arrow direction="down" /></a>
           </div>
         </div>
       </div>
