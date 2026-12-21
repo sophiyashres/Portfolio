@@ -41,7 +41,7 @@ function clearSpectrum(stage) {
   delete stage.dataset.spectrum;
 }
 
-export default function Hero({ emailDraftHref }) {
+export default function Hero() {
   const releaseTimer = useRef(null);
   useEffect(() => () => clearTimeout(releaseTimer.current), []);
 
@@ -89,7 +89,6 @@ export default function Hero({ emailDraftHref }) {
           <p>I’m a Computer Science student who designs simple, thoughtful and engaging digital experiences.</p>
           <div className="hero-actions">
             <a className="hero-work-link" href="#work">View my work <span aria-hidden="true">↓</span></a>
-            <a className="hero-contact-link" href={emailDraftHref}>Let’s talk <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>

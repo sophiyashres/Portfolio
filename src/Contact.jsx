@@ -14,7 +14,9 @@ export default function Contact() {
   return (
     <section className="contact-page section" aria-labelledby="contact-title">
       <div className="container contact-shell">
-        <h1 className="contact-display" id="contact-title">Let’s talk<span>.</span></h1>
+        <h1 className="contact-display" id="contact-title">
+          <a href={emailDraftHref}>Let’s talk<span>.</span></a>
+        </h1>
         <div className="contact-info">
           <ContactLinks />
         </div>

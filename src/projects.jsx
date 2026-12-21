@@ -1,3 +1,4 @@
+import solitaireCover from './assets/solitaire-unlocked.png';
 import remitflowCover from './assets/remitflow-cover.webp';
 import landingCover from './assets/landing-pages-cover.webp';
 import paletteCover from './assets/pofpalette-cover.webp';
@@ -5,6 +6,15 @@ import dotmCover from './assets/dotm-cover.webp';
 import newsCover from './assets/nayanews-cover.webp';
 
 export const projects = [
+  {
+    slug: 'solitaire-unlocked',
+    title: 'Solitaire Unlocked',
+    category: 'Mobile Game Design',
+    description: 'I was part of the design team for Solitaire Unlocked, a mobile card game where players can compare scores with friends and compete on a global leaderboard.',
+    url: 'https://www.solitaireunlocked.com/',
+    cover: solitaireCover,
+    alt: 'Solitaire Unlocked on three phones showing the download screen, card layout, and global leaderboard',
+  },
   {
     slug: 'remitflow',
     title: 'RemitFlow',

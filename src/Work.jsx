@@ -2,14 +2,15 @@ import { useRef } from 'react';
 import { ProjectArt, projects } from './projects.jsx';
 
 function ProjectCard({ project }) {
+  const Card = project.url ? 'a' : 'article';
   const titleId = `project-title-${project.slug}`;
   const descriptionId = `project-description-${project.slug}`;
 
   return (
-    <article
+    <Card
+      {...(project.url ? { href: project.url, target: '_blank', rel: 'noreferrer' } : { tabIndex: 0 })}
       className="project-card"
       id={`project-${project.slug}`}
-      tabIndex={0}
       aria-labelledby={titleId}
       aria-describedby={descriptionId}
     >
@@ -18,8 +19,9 @@ function ProjectCard({ project }) {
       <div className="project-details">
         <p className="project-category">{project.category}</p>
         <p className="project-description" id={descriptionId}>{project.description}</p>
+        {project.url && <span className="project-link">Visit game website ↗</span>}
       </div>
-    </article>
+    </Card>
   );
 }
 

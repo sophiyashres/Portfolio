@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import Contact, { ContactLinks, emailDraftHref } from './Contact.jsx';
+import Contact, { ContactLinks } from './Contact.jsx';
 import Hero from './Hero.jsx';
 import Work from './Work.jsx';
 import portrait from './assets/sophiya-portrait.jpg';
@@ -8,16 +8,9 @@ const contactHref = './contact.html';
 const navigation = [
   ['about', 'About'],
   ['work', 'Work'],
-  ['experience', 'Experience'],
   ['contact', 'Contact'],
 ];
 const skills = ['UI Design', 'UX Research', 'Prototyping', 'Wireframing'];
-const experience = [
-  { period: 'Jul — Sep 2026', role: 'UI/UX Intern', company: 'CODEIT' },
-  { period: 'Jul — Sep 2026', role: 'Design Team Member', company: 'Solitaire Unlocked' },
-  { period: 'Feb — Sep 2025', role: 'Digital Content Creator', company: 'Atriya Creations' },
-];
-
 function navigationHref(id, isContactPage) {
   if (id === 'contact') return contactHref;
   return `${isContactPage ? './' : ''}#${id}`;
@@ -114,37 +107,14 @@ function About() {
   );
 }
 
-function Experience() {
-  return (
-    <section className="experience section" id="experience">
-      <div className="container">
-        <div className="section-heading">
-          <p className="eyebrow"><span /> Experience</p>
-          <h2>Where I’ve worked.</h2>
-        </div>
-        <div className="timeline">
-          {experience.map(({ period, role, company }) => (
-            <article key={company}>
-              <time>{period}</time>
-              <div><h3>{role}</h3><p>{company}</p></div>
-              <span>↗</span>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function Footer({ isContactPage }) {
   return (
     <footer className="site-footer" id={isContactPage ? undefined : 'contact'}>
       <div className="container footer-shell">
         {!isContactPage && (
-          <a className="footer-cta" href={emailDraftHref}>
+          <div className="footer-cta">
             <h2 className="contact-display">Let’s talk<span>.</span></h2>
-            <span className="footer-cta-arrow" aria-hidden="true">↗</span>
-          </a>
+          </div>
         )}
         <div className="footer-columns">
           <div className="footer-identity">
@@ -187,7 +157,7 @@ export default function App({ isContactPage }) {
 
     if (!('IntersectionObserver' in window)) return;
 
-    const elements = main.current.querySelectorAll('.section-heading, .project-card, .timeline article');
+    const elements = main.current.querySelectorAll('.section-heading, .project-card');
     const observer = new IntersectionObserver(entries => {
       for (const entry of entries) {
         if (entry.isIntersecting) {
@@ -216,10 +186,9 @@ export default function App({ isContactPage }) {
           <Contact />
         ) : (
           <>
-            <Hero emailDraftHref={emailDraftHref} />
+            <Hero />
             <About />
             <Work />
-            <Experience />
           </>
         )}
       </main>
