@@ -1,6 +1,7 @@
 import solitaireCover from './assets/solitaire-unlocked.png';
 import remitflowCover from './assets/remitflow-cover.webp';
 import landingCover from './assets/landing-pages-cover.webp';
+import hospifloCover from './assets/hospiflo-cover.webp';
 import paletteCover from './assets/pofpalette-cover.webp';
 import dotmCover from './assets/dotm-cover.webp';
 import newsCover from './assets/nayanews-cover.webp';
@@ -30,6 +31,14 @@ export const projects = [
     description: 'A collection of landing pages for flight booking, restaurant management, podcast editing, and food ordering.',
     cover: landingCover,
     alt: 'SkyBook flight booking landing page displayed on a laptop',
+  },
+  {
+    slug: 'hospiflo',
+    title: 'Hospiflo',
+    category: 'Healthcare SaaS · Dashboard Design',
+    description: 'Hospiflo is a hospital management platform designed to simplify daily hospital operations through a centralized dashboard.',
+    cover: hospifloCover,
+    alt: 'Hospiflo dashboard on a laptop showing hospital activity, bed occupancy, pharmacy stock, and revenue',
   },
   {
     slug: 'palette',
