@@ -6,7 +6,6 @@ import Work from './Work.jsx';
 import Branding from './Branding.jsx';
 import portrait from './assets/sophiya-portrait.jpg';
 
-const contactHref = './contact.html';
 const navigation = [
   ['about', 'About'],
   ['work', 'Work'],
@@ -15,7 +14,6 @@ const navigation = [
 ];
 const skills = ['UI Design', 'UX Research', 'Prototyping', 'Wireframing'];
 function navigationHref(id, isContactPage) {
-  if (id === 'contact') return contactHref;
   return `${isContactPage ? './' : ''}#${id}`;
 }
 
