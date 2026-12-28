@@ -70,7 +70,7 @@ export default function Branding() {
           The C in Crochet doubles as a ball of yarn, with a crochet hook tucked into the lettering.
         </BrandProject>
         <BrandProject brand="साः" applications={saa}>
-          For साः, a Newar food corner, the logo pairs a steaming yomari with rounded Devanagari lettering.
+          साः means “yummy” in Newari. The logo for this Newar food corner pairs a steaming yomari with rounded Devanagari lettering.
         </BrandProject>
       </div>
     </section>
