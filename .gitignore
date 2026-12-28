@@ -6,3 +6,4 @@ dist/
 .venv/
 .vscode/
 phone-preview-qr.png
+.vercel/

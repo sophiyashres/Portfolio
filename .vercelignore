@@ -1,0 +1,6 @@
+.env*
+.venv/
+.vscode/
+*-qr*.png
+dist/
+node_modules/
