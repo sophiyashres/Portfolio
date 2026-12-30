@@ -1,3 +1,4 @@
+import pomocatCover from './assets/pomocat-cover.png';
 import solitaireCover from './assets/solitaire-unlocked.png';
 import remitflowCover from './assets/remitflow-cover.webp';
 import landingCover from './assets/landing-pages-cover.webp';
@@ -8,11 +9,22 @@ import newsCover from './assets/nayanews-cover.webp';
 
 export const projects = [
   {
+    slug: 'pomocat',
+    title: 'PomoCat',
+    category: 'Responsive Web Design · Frontend Development & Deployment',
+    description: 'A Pomodoro timer with a pixel-art cat to keep you company through focus sessions and breaks.',
+    url: 'https://pomocat-lac.vercel.app/',
+    linkLabel: 'Visit PomoCat',
+    cover: pomocatCover,
+    alt: 'PomoCat’s pixel-art room and countdown timer on a laptop, phone, and tablet',
+  },
+  {
     slug: 'solitaire-unlocked',
     title: 'Solitaire Unlocked',
     category: 'Mobile Game Design',
     description: 'I was part of the design team for Solitaire Unlocked, a mobile card game where players can compare scores with friends and compete on a global leaderboard.',
     url: 'https://www.solitaireunlocked.com/',
+    linkLabel: 'Visit game website',
     cover: solitaireCover,
     alt: 'Solitaire Unlocked on three phones showing the download screen, card layout, and global leaderboard',
   },

@@ -20,7 +20,7 @@ function ProjectCard({ project }) {
       <div className="project-details">
         <p className="project-category">{project.category}</p>
         <p className="project-description" id={descriptionId}>{project.description}</p>
-        {project.url && <span className="project-link">Visit game website <Arrow /></span>}
+        {project.url && <span className="project-link">{project.linkLabel} <Arrow /></span>}
       </div>
     </Card>
   );
